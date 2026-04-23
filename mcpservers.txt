@@ -1,0 +1,31 @@
+"mcpServers": {
+    "cal-mcp-stdio": {
+      "command": "python",
+      "args": ["C:\\Users\\AyeshaSarwar\\OneDrive - Royal Cyber Inc\\Desktop\\Task-01\\mcp_server_stdio.py"],
+      "env": {}
+    }
+  }
+
+# streamable-http
+
+"mcpServers": {
+    "cal-mcp": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "http://localhost:9000/mcp"]
+    }
+  }
+
+
+"mcpServers": {
+    "cal-mcp": {
+      "url": "http://localhost:9001/sse"
+    }
+  }
+
+
+
+
+
+
+
+
