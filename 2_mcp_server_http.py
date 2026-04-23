@@ -23,7 +23,7 @@ mcp = FastMCP(
     name="Cal MCP",
     instructions="MCP server for Cal.com scheduling v1.0.0 — supports listing event types, checking availability, and managing bookings.",
     host="0.0.0.0",
-    port=9000
+    port=int(os.environ.get("PORT", 9000))
 )
 
 # ---------------- EXCEPTIONS ----------------
